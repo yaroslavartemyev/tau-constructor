@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+control
+numpy
+sympy
+websockets
