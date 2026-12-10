@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import Plot from 'react-plotly.js';
-import { InlineMath } from 'react-katex';
 import { analyze } from '../api';
 import type { AnalyzeResponse, Block } from '../types';
 import type { FreqCard } from '../freqTheoryData';

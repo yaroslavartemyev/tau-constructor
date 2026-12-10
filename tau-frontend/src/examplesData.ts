@@ -1,3 +1,11 @@
+export type ExampleSection =
+  | 'blocks'
+  | 'structural'
+  | 'freq'
+  | 'stability'
+  | 'synthesis'
+  | 'constructor';
+
 export type ExampleCategory =
   | 'simple'
   | 'electronics'
@@ -11,6 +19,20 @@ export type ExampleCategory =
 export interface ExampleRow {
   label: string;
   text: string;
+}
+
+export interface ExampleLink {
+  label: string;
+  section: ExampleSection;
+}
+
+export interface Example {
+  id: string;
+  title: string;
+  category: ExampleCategory;
+  oneliner: string;
+  rows: ExampleRow[];
+  links?: ExampleLink[];
 }
 
 export interface ExampleLink {

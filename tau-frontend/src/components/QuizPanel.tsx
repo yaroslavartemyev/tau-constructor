@@ -10,6 +10,7 @@ const TOPIC_LABELS: Record<Topic, string> = {
   freq: 'Частотные характеристики',
   stability: 'Устойчивость',
   synthesis: 'Синтез',
+  examples: 'Примеры',
 };
 
 export default function QuizPanel() {

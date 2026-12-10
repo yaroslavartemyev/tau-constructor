@@ -113,7 +113,7 @@ export default function StabilityPanel({ data }: Props) {
               y: data.roots_im,
               type: 'scatter',
               mode: 'markers+text',
-              text: data.roots_re.map((r, i) => `p${i + 1}`),
+              text: data.roots_re.map((_, i) => `p${i + 1}`),
               marker: {
                 color: data.roots_re.map((r) => (r > 0 ? '#dc2626' : '#16a34a')),
                 size: 14,

@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { InlineMath } from 'react-katex';
 import type { StructuralCard } from '../structuralTheoryData';
 
 interface Props {

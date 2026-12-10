@@ -4,6 +4,7 @@ import { InlineMath } from 'react-katex';
 import { analyze, stability, type StabilityResponse } from '../api';
 import type { AnalyzeResponse } from '../types';
 import type { FreqCard } from '../freqTheoryData';
+import type { Block } from '../types';
 
 interface Props {
   card: FreqCard;
@@ -18,11 +19,11 @@ export default function LaxNyquistCard({ card }: Props) {
 
   const isCorrect = quizChecked && quizAnswer === card.quiz.correct;
 
-  const blocks = [
-    { id: 'ln1', type: 'gain' as const, params: { K } },
-    { id: 'ln2', type: 'aperiodic' as const, params: { K: 1, T: 1 } },
-    { id: 'ln3', type: 'aperiodic' as const, params: { K: 1, T: 0.5 } },
-  ];
+const blocks: Block[] = [
+  { id: 'ln1', type: 'gain', params: { K } },
+  { id: 'ln2', type: 'aperiodic', params: { K: 1, T: 1 } },
+  { id: 'ln3', type: 'aperiodic', params: { K: 1, T: 0.5 } },
+];
 
   useEffect(() => {
     analyze(blocks).then(setAnalyzeData).catch(console.error);
