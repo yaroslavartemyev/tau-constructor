@@ -1,6 +1,6 @@
 import type { Block, AnalyzeResponse } from './types';
 
-const API_URL = 'http://127.0.0.1:8000';
+const API_URL = 'https://tau-backend-yxnd.onrender.com';
 
 export async function analyze(blocks: Block[]): Promise<AnalyzeResponse> {
   const res = await fetch(`${API_URL}/api/analyze`, {
